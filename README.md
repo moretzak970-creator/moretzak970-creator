@@ -1,9 +1,11 @@
 <div align="center">
 
-  <!-- بنر هدر -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Morteza%20Khakshoor&fontSize=44&animation=fadeIn&fontAlignY=38&desc=Web%20%26%20UI/UX%20Designer%20%7C%20Digital%20Marketing%20%7C%20Bots%20%26%20Mini-Apps&descAlignY=62&descSize=17" width="100%" />
+  <!-- متن متحرک تایپ‌شونده (جایگزین بنر خراب قبلی) -->
+  <a href="https://cipweb.ir" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Morteza+Khakshoor+%F0%9F%91%8B;Web+%26+UI%2FUX+Designer+%40+cipweb.ir;WordPress+%7C+Elementor+%7C+Digital+Marketing;Building+Bots+%26+Mini-Apps+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
 
-  <!-- بج‌ها و لینک سایت -->
+  <!-- بج‌ها و شمارنده بازدید زنده -->
   <p>
     <a href="https://cipweb.ir" target="_blank">
       <img src="https://img.shields.io/badge/Agency-cipweb.ir-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="cipweb.ir" />
@@ -11,7 +13,15 @@
     <img src="https://komarev.com/ghpvc/?username=moretzak970-creator&label=Profile%20Views&color=6c5ce7&style=for-the-badge" alt="Profile Views" />
   </p>
 
+  <p>
+    <img src="https://img.shields.io/badge/Focus-Mobile--First%20UI%2FUX-1f6feb?style=flat-square" alt="UI/UX" />
+    <img src="https://img.shields.io/badge/CMS-WordPress%20%26%20Elementor-21759b?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
+    <img src="https://img.shields.io/badge/Marketing-Google%20Ads%20%26%20Divar-ea4335?style=flat-square&logo=googleads&logoColor=white" alt="Google Ads" />
+  </p>
+
 </div>
+
+---
 
 <div dir="rtl">
 
@@ -43,8 +53,8 @@
 
 ---
 
-### آمار فعالیت در گیت‌هاب
+### آمار زنده فعالیت (Live Streak Stats)
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=moretzak970-creator&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=moretzak970-creator&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak Stats" />
 
 </div>
